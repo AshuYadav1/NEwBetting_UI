@@ -514,7 +514,7 @@ export default function Home() {
             ].map((value, idx) => (
               <div
                 key={idx}
-                className="group h-72 w-full bg-white rounded-xl hover:bg-yellow-500 transition-all p-6 flex flex-col items-center gap-2"
+                className="group h-72 w-full bg-white rounded-xl hover:bg-yellow-500 transition-all p-6 flex flex-col items-center justify-center gap-2"
               >
                 <Image
                   src={`${value.img}`}
