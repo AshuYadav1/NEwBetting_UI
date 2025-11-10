@@ -39,12 +39,13 @@ const Footer = () => {
                 "Winfast99 Login",
                 "Winfast99 Club",
               ].map((item, idx) => (
-                <p
+                <a
+                  href={`https://wa.me/447447800467`}
                   key={idx}
                   className="hover:text-yellow-500 transition-transform cursor-pointer font-semibold"
                 >
                   {item}
-                </p>
+                </a>
               ))}
             </div>
           </div>
@@ -63,12 +64,13 @@ const Footer = () => {
                 "Terms and Conditions",
               ].map((item, idx) => (
                 <div key={item}>
-                  <p
+                  <a
+                    href={`https://wa.me/447447800467`}
                     key={idx}
                     className="hover:text-yellow-500 transition-transform cursor-pointer font-semibold mb-2"
                   >
                     {item}
-                  </p>
+                  </a>
                   <hr />
                 </div>
               ))}
@@ -87,12 +89,13 @@ const Footer = () => {
                 "Winfast99 Win",
                 "Winfast99 Login",
               ].map((item, idx) => (
-                <p
+                <a
+                  href={`https://wa.me/447447800467`}
                   key={idx}
                   className="hover:text-yellow-500 transition-transform cursor-pointer font-medium mb-2"
                 >
                   {item}
-                </p>
+                </a>
               ))}
             </div>
           </div>

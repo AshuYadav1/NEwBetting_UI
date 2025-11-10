@@ -491,7 +491,7 @@ export default function Home() {
         </div>
       </section>
       {/* Promo Section */}
-      <section className="min-h-[20rem] w-full bg-black py-10">
+      <section className="min-h-80 w-full bg-black py-10">
         <div className="max-w-6xl mx-auto px-4 text-white">
           <div className="h-60 md:h-80 w-full bg-red-500 rounded-xl"></div>
         </div>
