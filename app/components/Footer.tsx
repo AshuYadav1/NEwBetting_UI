@@ -4,10 +4,10 @@ const Footer = () => {
       {/* Keyword Strip */}
       <div className="w-full py-4 text-sm md:text-lg">
         <div className="max-w-6xl mx-auto px-4 text-center">
-          Reddy Anna | Reddy Anna Book | Reddy Anna Club | Reddybook|
-          Reddybook.club | Reddybook.win | Reddybook.live | Reddy Book |
-          Reddy999 | Reddy888 | Reddyclub Games | Reddy Anna Online Betting ID |
-          Reddy Anna Online Cricket ID | Reddy Anna Cricket Satta ID
+          Winfast99 | Winfast99 | Winfast99 Club | Winfast99| Winfast99.club |
+          Winfast99.win | Winfast99.live | Winfast99 | Winfast999 | Winfast888 |
+          Winfastclub Games | Winfast99 Online Betting ID | Winfast99 Online
+          Cricket ID | Winfast99 Cricket Satta ID
         </div>
       </div>
 
@@ -17,12 +17,12 @@ const Footer = () => {
           {/* Logo & Disclaimer */}
           <div className="flex-1 min-w-[250px]">
             <p className="text-sm md:text-base font-bold">
-              About Reddy Anna Book
+              About Winfast99
               <span className="block mt-4 font-normal tracking-widest">
-                Since 2010, Reddy Anna Book has provided online betting service
-                in India. Join our trusted 200+ branches network and Get
-                authorised ID. Create Reddy Anna Online Book id in 2 minutes. No
-                KYC, no documentation, instant approval.
+                Since 2010, Winfast99 has provided online betting service in
+                India. Join our trusted 200+ branches network and Get authorised
+                ID. Create Winfast99 Online Book id in 2 minutes. No KYC, no
+                documentation, instant approval.
               </span>
             </p>
           </div>
@@ -32,12 +32,12 @@ const Footer = () => {
             <h3 className="text-lg font-bold">About</h3>
             <div className=" mt-2 grid text-sm md:text-base space-y-2">
               {[
-                "Reddy Anna",
-                "Reddy Anna Online Book",
-                "Reddy Book",
-                "Reddy Anna Booking",
-                "Reddy Anna Book Login",
-                "Reddy Anna Club",
+                "Winfast99",
+                "Winfast99 Online Book",
+                "Winfast99",
+                "Winfast99ing",
+                "Winfast99 Login",
+                "Winfast99 Club",
               ].map((item, idx) => (
                 <p
                   key={idx}
@@ -79,13 +79,13 @@ const Footer = () => {
           <div className="flex-1 min-w-[250px]">
             <div className="mt-2 grid text-sm md:text-lg space-y-2">
               {[
-                "Reddy Anna ID",
-                "Reddy Anna Book",
-                "Reddy Anna Book Exchange",
-                "Reddybook",
-                "Reddy Book Club",
-                "Reddy Book Win",
-                "Reddy Anna Login",
+                "Winfast99 ID",
+                "Winfast99",
+                "Winfast99 Exchange",
+                "Winfast99",
+                "Winfast99 Club",
+                "Winfast99 Win",
+                "Winfast99 Login",
               ].map((item, idx) => (
                 <p
                   key={idx}
@@ -103,7 +103,7 @@ const Footer = () => {
         Disclaimer:- This Website is only for 18+ users. If you are from
         Telangana, Orissa, Assam, Sikkim, and Nagaland Please leave the website
         immediately. Be aware of fraudsters, we only deal via WhatsApp <br />{" "}
-        Copyright © 2024 Reddy Anna Book
+        Copyright © 2024 Winfast99
       </p>
     </footer>
   );

@@ -3,24 +3,24 @@ import FaqAccordion from "./components/FaqAccordion";
 
 const faqData = [
   {
-    question: "What is Reddy Anna Book?",
+    question: "What is Winfast99?",
     answer:
-      "In brief, Reddy Anna Book is a leading online betting site with numerous sports and games options for bettors. Top odds, user friendly interface and safe environment make up the best features that define Reddy Anna Book’s experience in betting.",
+      "In brief, Winfast99 is a leading online betting site with numerous sports and games options for bettors. Top odds, user friendly interface and safe environment make up the best features that define Winfast99’s experience in betting.",
   },
   {
-    question: "How do I sign up for Reddy Anna Book?",
+    question: "How do I sign up for Winfast99?",
     answer:
       "To sign up, visit the homepage here and click on ‘Register’. Supply all needed information; verify email address once done then start playing within no time at all.",
   },
   {
-    question: "Is Reddy Anna Book safe and secure?",
+    question: "Is Winfast99 safe and secure?",
     answer:
-      "Yes, personal data transmission over SSL-encrypted lines belonging to third parties are secured when playing or placing orders on websites such as Reddy Anna Book which comply with industry standards for privacy protection regulations etc.",
+      "Yes, personal data transmission over SSL-encrypted lines belonging to third parties are secured when playing or placing orders on websites such as Winfast99 which comply with industry standards for privacy protection regulations etc.",
   },
   {
-    question: "What sports can be betted on with Reddy Anna Book?",
+    question: "What sports can be betted on with Winfast99?",
     answer:
-      "Reddy Anna Book offers a variety of sports such as cricket, soccer, baseball, tennis among others. You can choose local and international games to gamble on.",
+      "Winfast99 offers a variety of sports such as cricket, soccer, baseball, tennis among others. You can choose local and international games to gamble on.",
   },
   {
     question: "Are there any bonuses for new users?",
@@ -28,17 +28,17 @@ const faqData = [
       "Yes, we have welcome bonus for new users. For our current promotions you will find them in the “Bonuses”. In addition to these expect seasonal bonuses and special event bonuses too.",
   },
   {
-    question: "How do I deposit money into my Reddy Anna book account?",
+    question: "How do I deposit money into my Winfast99 account?",
     answer:
       "Depositing funds is so simple; just log in to your account then go to “Deposit” section and select payment methods available. Follow the instructions provided to complete the transaction.",
   },
   {
-    question: "Which payment options are available on Reddy Anna Book?",
+    question: "Which payment options are available on Winfast99?",
     answer:
-      "Reddy Anna Book has various methods through which payments can be made including credit/debit cards, net banking and UPI e-wallets amongst others. We ensure that all transactions are secure and prompt.",
+      "Winfast99 has various methods through which payments can be made including credit/debit cards, net banking and UPI e-wallets amongst others. We ensure that all transactions are secure and prompt.",
   },
   {
-    question: "How do I withdraw money from Reddy Anna Book?",
+    question: "How do I withdraw money from Winfast99?",
     answer:
       "To extract your winnings out of the website you need to login into your account then click on “Withdraw” option which is found at the top right corner of your screen select the option that suits you best together with an amount that you would like withdrawing then follow instructions provided thereafter.",
   },
@@ -53,17 +53,17 @@ export default function Home() {
   function getBenefitDescription(title: string) {
     switch (title) {
       case "Trusted and reliable platform":
-        return "Reddy Anna Book has built a solid reputation over the years as a trusted and reliable platform for online betting, with thousands of satisfied customers.";
+        return "Winfast99 has built a solid reputation over the years as a trusted and reliable platform for online betting, with thousands of satisfied customers.";
       case "Wide range of betting options":
         return "The platform offers a wide selection of betting options for every cricket fan’s preferences, allowing users to bet on international matches, domestic leagues, or even specific events within a game.";
       case "24-hour withdrawal service":
-        return "Reddy Anna Book is known for its 24-hour withdrawal service, ensuring that users can easily withdraw their winnings at any time.";
+        return "Winfast99 is known for its 24-hour withdrawal service, ensuring that users can easily withdraw their winnings at any time.";
       case "User-friendly interface":
         return "The platform is designed to be user-friendly, making it easy for users to navigate and access various betting options.";
       case "Mobile-friendly design":
         return "The website is designed to be mobile-friendly, ensuring that users can access it easily from their smartphones or tablets.";
       case "24/7 customer support":
-        return "Reddy Anna Book offers excellent customer support, available round the clock to address any inquiries or concerns.";
+        return "Winfast99 offers excellent customer support, available round the clock to address any inquiries or concerns.";
       default:
         return "";
     }
@@ -74,47 +74,74 @@ export default function Home() {
       {" "}
       <div className="min-h-screen w-full xl:w-[60%] flex flex-col gap-4 mb-10 px-4">
         <h1 className="text-3xl md:text-5xl text-center font-bold">
-          Reddy Anna Book Live Cricket Betting
+          Winfast99 Live Cricket Betting
         </h1>
 
         {/* Sports Categories */}
         <section className="w-full grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 overflow-x-auto md:overflow-visible text-white font-medium py-2">
-          <div className="h-20 bg-[url('/criket.webp')] bg-cover rounded-xl shadow-xl text-center py-1">
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-20 bg-[url('/criket.webp')] bg-cover rounded-xl shadow-xl text-center py-1"
+          >
             Cricket
-          </div>
-          <div className="h-20 bg-[url('/Football.webp')] bg-cover rounded-xl shadow-xl text-center py-1">
+          </a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-20 bg-[url('/Football.webp')] bg-cover rounded-xl shadow-xl text-center py-1"
+          >
             Football
-          </div>
-          <div className="h-20 bg-[url('/Tennis.webp')] bg-cover rounded-xl bg-linear-to-tr from-red-800 shadow-xl text-center py-1">
+          </a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-20 bg-[url('/Tennis.webp')] bg-cover rounded-xl bg-linear-to-tr from-red-800 shadow-xl text-center py-1"
+          >
             Tennis
-          </div>
-          <div className="h-20 bg-[url('/horserace.webp')] bg-cover rounded-xl bg-linear-to-tr from-orange-800 shadow-xl text-center py-1">
+          </a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-20 bg-[url('/horserace.webp')] bg-cover rounded-xl bg-linear-to-tr from-orange-800 shadow-xl text-center py-1"
+          >
             Horse Racing
-          </div>
-          <div className="h-20 rounded-xl bg-[url('/greyHound.webp')] bg-cover shadow-xl text-center py-1">
+          </a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="hidden md:block h-20 rounded-xl bg-[url('/greyHound.webp')] bg-cover shadow-xl text-center py-1"
+          >
             Greyhound Racing
-          </div>
+          </a>
         </section>
 
         {/* Quick Access Grid */}
         <section className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div className="h-28 w-full bg-[url('/e-cricket-quick-bg.webp')] rounded-xl text-white font-bold px-8 py-7">
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-[url('/e-cricket-quick-bg.webp')] bg-contain rounded-xl text-white font-bold px-8 py-7"
+          >
             E-Cricket
-          </div>
-          <div className="h-28 w-full bg-[url('/evolution-quick-bg.webp')] rounded-xl text-white font-bold px-8 py-7">
+          </a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-[url('/evolution-quick-bg.webp')] bg-contain rounded-xl text-white font-bold px-8 py-7"
+          >
             Evolution
-          </div>
-          <div className="h-28 w-full bg-[url('/aviator.webp')] rounded-xl text-white font-bold px-8 py-7">
+          </a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-[url('/aviator.webp')] bg-contain rounded-xl text-white font-bold px-8 py-7"
+          >
             Aviator
-          </div>
-          <div className="h-28 w-full bg-[url('/sportsbook-quick-bg.webp')] rounded-xl text-white font-bold px-8 py-7">
+          </a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-[url('/sportsbook-quick-bg.webp')] bg-contain rounded-xl text-white font-bold px-8 py-7"
+          >
             SportsBook
-          </div>
+          </a>
         </section>
 
         <section className="w-full">
           {/* Cricket Header */}
-          <p className="w-60 h-12 px-4 text-xl md:text-2xl font-bold text-white bg-red-700 flex items-center gap-3">
+          <p className="w-full sm:w-60 h-12 px-4 text-xl md:text-2xl font-bold text-white bg-red-700 flex justify-center sm:justify-start items-center gap-3">
             <Image
               src="/cricketicon.webp"
               alt="ball img"
@@ -146,7 +173,7 @@ export default function Home() {
                   {teams}
                   <span className="text-sm font-normal">{league}</span>
                 </p>
-                <div className="h-10 min-w-32 flex items-center justify-center text-green-600 font-bold">
+                <div className="h-10 min-w-32 flex items-center animate-pulse justify-center text-green-600 font-bold">
                   LIVE
                 </div>
                 <p className="h-10 min-w-10 flex items-center justify-center text-black font-bold">
@@ -160,9 +187,12 @@ export default function Home() {
                     BM
                   </p>
                 </div>
-                <button className="px-6 md:px-10 py-2 bg-red-600 font-medium rounded-3xl text-white text-sm md:text-lg whitespace-nowrap">
+                <a
+                  href={`https://wa.me/447447800467`}
+                  className="px-6 md:px-10 py-2 bg-red-600 font-medium rounded-3xl text-white text-sm md:text-lg whitespace-nowrap"
+                >
                   make bet
-                </button>
+                </a>
               </div>
             ))}
           </div>
@@ -170,7 +200,7 @@ export default function Home() {
 
         <section className="w-full space-y-4 mt-8">
           {/* Football Header */}
-          <p className="w-60 h-12 px-4 text-xl md:text-2xl font-bold text-white bg-red-700 flex items-center gap-3">
+          <p className="w-full sm:w-60 h-12 px-4 text-xl md:text-2xl font-bold text-white bg-red-700 flex justify-center sm:justify-start items-center gap-3">
             <Image
               src="/footballicon.webp"
               alt="ball img"
@@ -216,16 +246,19 @@ export default function Home() {
                     BM
                   </p>
                 </div>
-                <button className="px-6 md:px-10 py-2 bg-red-600 font-medium rounded-3xl text-white text-sm md:text-lg whitespace-nowrap">
+                <a
+                  href={`https://wa.me/447447800467`}
+                  className="px-6 md:px-10 py-2 bg-red-600 font-medium rounded-3xl text-white text-sm md:text-lg whitespace-nowrap"
+                >
                   make bet
-                </button>
+                </a>
               </div>
             ))}
           </div>
         </section>
         <section className="w-full space-y-4 mt-8">
           {/* Football Header */}
-          <p className="w-60 h-12 px-4 text-xl md:text-2xl font-bold text-white bg-red-700 flex items-center gap-3">
+          <p className="w-full sm:w-60 h-12 px-4 text-xl md:text-2xl font-bold text-white bg-red-700 flex justify-center sm:justify-start items-center gap-3">
             <Image
               src="/tenniscon.webp"
               alt="ball img"
@@ -271,9 +304,12 @@ export default function Home() {
                     BM
                   </p>
                 </div>
-                <button className="px-6 md:px-10 py-2 bg-red-600 font-medium rounded-3xl text-white text-sm md:text-lg whitespace-nowrap">
+                <a
+                  href={`https://wa.me/447447800467`}
+                  className="px-6 md:px-10 py-2 bg-red-600 font-medium rounded-3xl text-white text-sm md:text-lg whitespace-nowrap"
+                >
                   make bet
-                </button>
+                </a>
               </div>
             ))}
           </div>
@@ -282,61 +318,154 @@ export default function Home() {
           Casino
         </div>
         <section className="grid grid-cols-2  sm:grid-cols-3 md:grid-cols-4 gap-4">
-          <div className="h-48 w-40 bg-[url('/KM-7_Up_7_Down.webp')] rounded-xl mx-auto"></div>
-          <div className="h-48 w-40 bg-[url('/KM-Dragon_Tiger_2.webp')] rounded-xl mx-auto"></div>
-          <div className="h-48 w-40 bg-[url('/KM-European_Roulette.webp')] rounded-xl mx-auto"></div>
-          <div className="h-48 w-40 bg-[url('/KM-Minesweeper.webp')] rounded-xl mx-auto"></div>
-          <div className="h-48 w-40 bg-[url('/jili-72.webp')] rounded-xl mx-auto"></div>
-          <div className="h-48 w-40 bg-[url('/jili-74.webp')] rounded-xl mx-auto"></div>
-          <div className="h-48 w-40 bg-[url('/jili-94.webp')] rounded-xl mx-auto"></div>
-          <div className="h-48 w-40 bg-[url('/KM-Coin_Toss.webp')] rounded-xl mx-auto"></div>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-48 w-40 bg-[url('/KM-7_Up_7_Down.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-48 w-40 bg-[url('/KM-Dragon_Tiger_2.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-48 w-40 bg-[url('/KM-European_Roulette.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-48 w-40 bg-[url('/KM-Minesweeper.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-48 w-40 bg-[url('/jili-72.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-48 w-40 bg-[url('/jili-74.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-48 w-40 bg-[url('/jili-94.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-48 w-40 bg-[url('/KM-Coin_Toss.webp')] rounded-xl mx-auto"
+          ></a>
         </section>
         <div className="h-10 w-full bg-white shadow-lg text-xl font-bold text-center py-1">
           Indian Card Games
         </div>
-        <section className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-4">
-          <div className="h-28 w-full bg-no-repeat bg-[url('/2cards_teenpatti.webp')] bg-cover rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-[url('/32casino.webp')] bg-cover rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-[url('/2020poker.webp')] bg-cover rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-[url('/aaa.webp')] bg-cover rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-[url('/andarbahar1.webp')] bg-cover rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-[url('/casinowar.webp')] bg-cover rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-[url('/hi-low.webp')] bg-cover rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-[url('/liveteenpatti.webp')] bg-cover rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-[url('/Muflis_teenpatti.webp')] bg-cover rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-[url('/roullete.webp')] bg-cover rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-[url('/teenpatti_test.webp')] bg-cover rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-[url('/teenpattit20.webp')] bg-cover rounded-xl mx-auto"></div>
+        <section className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-4">
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-36 w-full bg-no-repeat bg-cover bg-[url('/2cards_teenpatti.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-36 w-full bg-no-repeat bg-cover bg-[url('/32casino.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-36 w-full bg-no-repeat bg-cover bg-[url('/2020poker.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-36 w-full bg-no-repeat bg-cover bg-[url('/aaa.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-36 w-full bg-no-repeat bg-cover bg-[url('/andarbahar1.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-36 w-full bg-no-repeat bg-cover bg-[url('/casinowar.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-36 w-full bg-no-repeat bg-cover bg-[url('/hi-low.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-36 w-full bg-no-repeat bg-cover bg-[url('/liveteenpatti.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-36 w-full bg-no-repeat bg-cover bg-[url('/Muflis_teenpatti.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-36 w-full bg-no-repeat bg-cover bg-[url('/roullete.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-36 w-full bg-no-repeat bg-cover bg-[url('/teenpatti_test.webp')] rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-36 w-full bg-no-repeat bg-cover bg-[url('/teenpattit20.webp')] rounded-xl mx-auto"
+          ></a>
         </section>
         <div className="h-10 w-full bg-white shadow-lg text-xl font-bold text-center py-1">
           Casino
         </div>
         <section className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-5 gap-4">
-          <div className="h-28 w-full bg-no-repeat bg-cover bg-[url('/betgamesb.webp')] bg-violet-200 rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-cover bg-[url('/bingob.webp')] bg-violet-200 rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-cover bg-[url('/casinob.webp')] bg-violet-200 rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-cover bg-[url('/ezugib.webp')] bg-violet-200 rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-cover bg-[url('/fishingb.webp')] bg-violet-200 rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-cover bg-[url('/jilib.webp')] bg-violet-200 rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-cover bg-[url('/liveb.webp')] bg-violet-200 rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-cover bg-[url('/superspadeb.webp')] bg-violet-200 rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-cover bg-[url('/tablegamesb.webp')] bg-violet-200 rounded-xl mx-auto"></div>
-          <div className="h-28 w-full bg-no-repeat bg-cover bg-[url('/virtualb.webp')] bg-violet-200 rounded-xl mx-auto"></div>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/betgamesb.webp')] bg-violet-200 rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/bingob.webp')] bg-violet-200 rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/casinob.webp')] bg-violet-200 rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/ezugib.webp')] bg-violet-200 rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/fishingb.webp')] bg-violet-200 rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/jilib.webp')] bg-violet-200 rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/liveb.webp')] bg-violet-200 rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/superspadeb.webp')] bg-violet-200 rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/tablegamesb.webp')] bg-violet-200 rounded-xl mx-auto"
+          ></a>
+          <a
+            href={`https://wa.me/447447800467`}
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/virtualb.webp')] bg-violet-200 rounded-xl mx-auto"
+          ></a>
         </section>
       </div>
       {/* Hero Section */}
-      <section className="min-h-[24rem] w-full bg-gradient-to-t from-red-900 to-black">
+      <section className="min-h-96 w-full bg-linear-to-t from-red-900 to-black">
         <div className="h-full max-w-6xl mx-auto px-4 text-white flex flex-col md:flex-row items-center justify-between gap-10 py-10">
           <div className="text-center md:text-left">
             <h2 className="text-3xl md:text-4xl font-extrabold">
-              Join Reddy Anna Book
+              Join Winfast99
             </h2>
             <p className="text-2xl md:text-3xl font-bold mt-4">
               Best Online Betting Platform in India
             </p>
-            <button className="py-3 px-10 md:px-20 bg-yellow-500 text-black font-bold rounded-full mt-6">
+            <a
+              href={`https://wa.me/447447800467`}
+              className="py-3 px-10 md:px-20 bg-yellow-500 text-black font-bold rounded-full mt-6"
+            >
               Sign Up
-            </button>
+            </a>
           </div>
           <div className="h-60 md:h-72 w-full md:w-[540px] bg-red-500 rounded-xl"></div>
         </div>
@@ -345,14 +474,12 @@ export default function Home() {
       <section className="w-full bg-black py-10">
         <div className="max-w-6xl mx-auto px-4 text-white grid grid-cols-1 md:grid-cols-2 gap-10">
           <div className="space-y-4">
-            <h2 className="text-3xl md:text-4xl font-bold">
-              About Reddy Anna Book
-            </h2>
+            <h2 className="text-3xl md:text-4xl font-bold">About Winfast99</h2>
             <p className="text-base md:text-lg tracking-wide">
-              Since 2010, Reddy Anna Book has been the best online betting ID
-              website for live cricket betting. It is secure and easy to use for
-              new betting players. This website’s owner is Reddy Anna. We
-              provide Reddy Anna ID only on WhatsApp.
+              Since 2010, Winfast99 has been the best online betting ID website
+              for live cricket betting. It is secure and easy to use for new
+              betting players. This website’s owner is Reddy Anna. We provide
+              Reddy Anna ID only on WhatsApp.
             </p>
             <p className="text-base md:text-lg tracking-wide">
               Get a new Reddy Anna Online ID in one minute on WhatsApp. 24-hour
@@ -373,8 +500,7 @@ export default function Home() {
       <section className="w-full bg-black py-10">
         <div className="max-w-6xl mx-auto px-4 text-white">
           <h2 className="text-3xl md:text-4xl font-bold text-center">
-            What are the benefits of using the Reddy Anna Book for cricket
-            betting?
+            What are the benefits of using the Winfast99 for cricket betting?
           </h2>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
@@ -406,16 +532,16 @@ export default function Home() {
       <section className="w-full bg-black py-10">
         <div className="max-w-6xl mx-auto px-4 text-white">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-6">
-            Reddy Anna Book Registration Process
+            Winfast99 Registration Process
           </h2>
 
           <p className="text-base md:text-lg font-bold">
             There are several ways to create an account. Here are the steps to
-            create an account on Reddy Anna Book:
+            create an account on Winfast99:
           </p>
 
           <ul className="text-base md:text-lg font-bold list-disc pl-6 space-y-2 my-4">
-            <li>Visit the Reddy Anna Book website reddysports.com</li>
+            <li>Visit the Winfast99 website reddysports.com</li>
             <li>Click on the “Sign Up” button.</li>
             <li>
               You will be directed to our Reddy Anna Register / Sign Up Page.
@@ -435,9 +561,12 @@ export default function Home() {
             </li>
           </ul>
 
-          <button className="px-8 py-3 font-bold rounded-full bg-yellow-500 text-black">
+          <a
+            href={`https://wa.me/447447800467`}
+            className="px-8 py-3 font-bold rounded-full bg-yellow-500 text-black"
+          >
             Get Your Reddy Anna ID
-          </button>
+          </a>
         </div>
       </section>
       {/* Login Section */}
@@ -467,7 +596,7 @@ export default function Home() {
             Which games are available on Reddy Anna?
           </h2>
           <p className="text-base md:text-lg">
-            Reddy Anna Book offers 100+ live sports including Cricket, Football,
+            Winfast99 offers 100+ live sports including Cricket, Football,
             Tennis, Horse Racing, and Greyhound Racing. It covers national and
             international tournaments. Play casino games like Poker, Roulette,
             Slots, Teen Patti, and many more with real users.
@@ -499,7 +628,7 @@ export default function Home() {
       <section className="w-full bg-black py-10">
         <div className="max-w-3xl mx-auto px-4 text-white">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-6">
-            How Does Reddy Anna Book ID Work?
+            How Does Winfast99 ID Work?
           </h2>
           <ul className="text-base md:text-lg list-decimal pl-6 space-y-2">
             <li>
@@ -537,9 +666,9 @@ export default function Home() {
             bank account. A small fee may apply.
           </p>
           <p className="text-base md:text-lg">
-            Reddy Anna Book is a trusted betting platform. Register for your
-            cricket ID online, follow the instructions, and play responsibly.
-            24-hour deposit and withdrawal options are available.
+            Winfast99 is a trusted betting platform. Register for your cricket
+            ID online, follow the instructions, and play responsibly. 24-hour
+            deposit and withdrawal options are available.
           </p>
           <p className="text-base md:text-lg">
             Before finalizing the withdrawal, we’ll double-check your details to
@@ -552,7 +681,7 @@ export default function Home() {
       <section className="w-full bg-black py-10">
         <div className="max-w-4xl mx-auto px-4 text-white">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-6">
-            What Are the Payment Methods Accepted by Reddy Anna Book?
+            What Are the Payment Methods Accepted by Winfast99?
           </h2>
           <p className="text-base md:text-lg">
             The platform supports Net Banking, Bank Transfer, Paytm, Google Pay,
@@ -562,9 +691,12 @@ export default function Home() {
           </p>
           <div className="h-28 w-full bg-red-400 mt-8 rounded-md"></div>
           <div className="flex justify-center mt-10">
-            <button className="px-8 py-3 font-bold rounded-full bg-yellow-500 text-black">
+            <a
+              href={`https://wa.me/447447800467`}
+              className="px-8 py-3 font-bold rounded-full bg-yellow-500 text-black"
+            >
               Get Your Reddy Anna ID
-            </button>
+            </a>
           </div>
         </div>
       </section>
@@ -615,9 +747,12 @@ export default function Home() {
               <br className="hidden md:block" /> Service executives.
             </p>
           </div>
-          <button className="py-3 px-10 md:px-20 bg-yellow-500 text-black font-bold rounded-full mt-4 md:mt-0">
+          <a
+            href={`https://wa.me/447447800467`}
+            className="py-3 px-10 md:px-20 bg-yellow-500 text-black font-bold rounded-full mt-4 md:mt-0"
+          >
             Contact Now
-          </button>
+          </a>
         </div>
       </section>
       {/* Recent Blogs Section */}

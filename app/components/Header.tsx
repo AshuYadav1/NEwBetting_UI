@@ -5,22 +5,26 @@ const Header = () => {
     <header className="h-auto w-full bg-black text-white px-6 py-4 flex justify-center">
       <div className="h-auto w-full md:h-12 md:w-[70%] flex justify-between items-center">
         <div className="flex justify-between items-center w-full md:w-auto">
-          {/* <Image
-          src={"/LOGO.png"}
-          alt="banner"
-          width={160}
-          height={60}
-          className="size-14 md:size-16 lg:size-20"
-        /> */}
-
-          <h1 className="text-3xl">LOGO</h1>
+          <Image
+            src={"/LOGO.png"}
+            alt="banner"
+            width={160}
+            height={60}
+            className="size-14 md:size-16 lg:size-20"
+          />
         </div>
 
         <div className="flex flex-row gap-2 md:gap-6">
-          <a className="px-4 py-2 rounded-lg bg-amber-300 font-semibold text-white hover:scale-95 hover:text-blue-800 transition-transform cursor-pointer">
+          <a
+            href={`https://wa.me/447447800467`}
+            className="px-4 py-2 rounded-lg bg-amber-300 font-semibold text-white hover:scale-95 hover:text-blue-800 transition-transform cursor-pointer"
+          >
             Login
           </a>
-          <a className="px-4 py-2 rounded-lg bg-amber-300 font-semibold text-white hover:scale-95 hover:text-blue-800 transition-transform cursor-pointer">
+          <a
+            href={`https://wa.me/447447800467`}
+            className="px-4 py-2 rounded-lg bg-amber-300 font-semibold text-white hover:scale-95 hover:text-blue-800 transition-transform cursor-pointer"
+          >
             Signup
           </a>
         </div>
