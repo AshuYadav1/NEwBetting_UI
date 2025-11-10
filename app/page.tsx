@@ -478,11 +478,11 @@ export default function Home() {
             <p className="text-base md:text-lg tracking-wide">
               Since 2010, Winfast99 has been the best online betting ID website
               for live cricket betting. It is secure and easy to use for new
-              betting players. This website’s owner is Reddy Anna. We provide
-              Reddy Anna ID only on WhatsApp.
+              betting players. This website’s owner is Winfast99. We provide
+              Winfast99 ID only on WhatsApp.
             </p>
             <p className="text-base md:text-lg tracking-wide">
-              Get a new Reddy Anna Online ID in one minute on WhatsApp. 24-hour
+              Get a new Winfast99 Online ID in one minute on WhatsApp. 24-hour
               Refill and Withdrawal service for all our customers. We have more
               than 10 Lakh happy customers and over 200 offline branches.
             </p>
@@ -550,14 +550,14 @@ export default function Home() {
             <li>Visit the Winfast99 website reddysports.com</li>
             <li>Click on the “Sign Up” button.</li>
             <li>
-              You will be directed to our Reddy Anna Register / Sign Up Page.
+              You will be directed to our Winfast99 Register / Sign Up Page.
             </li>
             <li>
               Fill required details, such as your phone number and Password.
             </li>
             <li>You will receive OTP on your phone number.</li>
             <li>Click on Register button.</li>
-            <li>Your Reddy Anna account is Created.</li>
+            <li>Your Winfast99 account is Created.</li>
             <li>
               You might be contacted through customer support to verify account.
             </li>
@@ -571,7 +571,7 @@ export default function Home() {
             href={`https://wa.me/447447800467`}
             className="px-8 py-3 font-bold rounded-full bg-yellow-500 text-black"
           >
-            Get Your Reddy Anna ID
+            Get Your Winfast99 ID
           </a>
         </div>
       </section>
@@ -579,15 +579,15 @@ export default function Home() {
       <section className="w-full bg-black py-10 mx-auto">
         <div className="max-w-6xl mx-auto px-4 text-white grid grid-cols-1 md:grid-cols-2 gap-10">
           <div className="space-y-4">
-            <h2 className="text-3xl md:text-4xl font-bold">Reddy Anna Login</h2>
+            <h2 className="text-3xl md:text-4xl font-bold">Winfast99 Login</h2>
             <p className="text-base md:text-lg font-medium">Login process:</p>
             <ul className="text-base md:text-lg list-disc pl-6 space-y-2">
-              <li>Click on the “Reddy Anna Login” button.</li>
+              <li>Click on the “Winfast99 Login” button.</li>
               <li>Enter your Contact and Password.</li>
               <li>Click on Login button.</li>
               <li>If you forget password then you can reset on this page.</li>
               <li>
-                Reddy Anna also provides Demo ID to explore the platform without
+                Winfast99 also provides Demo ID to explore the platform without
                 creating an account.
               </li>
             </ul>
@@ -599,7 +599,7 @@ export default function Home() {
       <section className="w-full bg-black py-10">
         <div className="max-w-6xl mx-auto px-4 text-white text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">
-            Which games are available on Reddy Anna?
+            Which games are available on Winfast99?
           </h2>
           <p className="text-base md:text-lg">
             Winfast99 offers 100+ live sports including Cricket, Football,
@@ -613,7 +613,7 @@ export default function Home() {
       <section className="w-full bg-black py-10">
         <div className="max-w-5xl mx-auto px-4 text-white">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-6">
-            How to Add Funds to Your Reddy Anna Account?
+            How to Add Funds to Your Winfast99 Account?
           </h2>
           <p className="text-base md:text-lg font-medium mb-4">
             To place a bet, users need to deposit funds into their registered
@@ -664,7 +664,7 @@ export default function Home() {
       <section className="w-full bg-black py-10">
         <div className="max-w-4xl mx-auto px-4 text-white space-y-4">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-6">
-            How to Withdraw Cash From Reddy Anna?
+            How to Withdraw Cash From Winfast99?
           </h2>
           <p className="text-base md:text-lg">
             Withdrawing your winnings is easy. Just send a withdrawal request to
@@ -703,7 +703,7 @@ export default function Home() {
               href={`https://wa.me/447447800467`}
               className="px-8 py-3 font-bold rounded-full bg-yellow-500 text-black"
             >
-              Get Your Reddy Anna ID
+              Get Your Winfast99 ID
             </a>
           </div>
         </div>
@@ -712,26 +712,26 @@ export default function Home() {
       <section className="w-full bg-black py-10">
         <div className="max-w-5xl mx-auto px-4 text-white">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-6">
-            Get All Reddy IDs Here
+            Get All Winfast99IDs Here
           </h2>
           <p className="text-base md:text-lg mb-6">
-            Reddy Anna, Reddy Book, Reddybook.club, and Reddybook.win are unique
-            IDs provided by Reddysports.com. These IDs unlock features like
-            sports betting, live casino games, and promotions. They are your
-            personal gateway to the betting world.
+            Winfast99, Winfast99Book, Reddybook.club, and Reddybook.win are
+            unique IDs provided by Reddysports.com. These IDs unlock features
+            like sports betting, live casino games, and promotions. They are
+            your personal gateway to the betting world.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               {
-                title: "Reddy Book ID",
+                title: "Winfast99Book ID",
                 desc: "Your primary account ID for placing bets on cricket, football, and other sports.",
               },
               {
-                title: "Reddy Book Club ID",
+                title: "Winfast99Book Club ID",
                 desc: "Exclusive access to club-only promotions and events for members.",
               },
               {
-                title: "Reddy Book Win ID",
+                title: "Winfast99Book Win ID",
                 desc: "Unlocks win bonuses, higher betting limits, and priority support.",
               },
             ].map(({ title, desc }) => (
@@ -748,10 +748,10 @@ export default function Home() {
         <div className="max-w-4xl mx-auto px-4 text-white flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h2 className="text-3xl md:text-4xl font-extrabold">
-              Reddy Anna Customer Care
+              Winfast99 Customer Care
             </h2>
             <p className="text-lg md:text-xl mt-4">
-              Feel free to contact our Reddy Anna 24×7 Customer{" "}
+              Feel free to contact our Winfast99 24×7 Customer{" "}
               <br className="hidden md:block" /> Service executives.
             </p>
           </div>
@@ -771,35 +771,35 @@ export default function Home() {
             {[
               {
                 title:
-                  "How to Verify Your Reddy Anna ID for Secure Transactions",
+                  "How to Verify Your Winfast99 ID for Secure Transactions",
                 date: "November 8, 2025",
                 imgUrl: "/Pic6.png",
               },
               {
-                title: "Reddy Anna ID KYC Process Explained: Why It Matters",
+                title: "Winfast99 ID KYC Process Explained: Why It Matters",
                 date: "November 8, 2025",
                 imgUrl: "/Pic7.png",
               },
               {
                 title:
-                  "India vs Australia 4th T20I 2025 Analysis and Final Match Prediction – Reddy Anna Insights",
+                  "India vs Australia 4th T20I 2025 Analysis and Final Match Prediction – Winfast99 Insights",
                 date: "November 8, 2025",
                 imgUrl: "/Pic8.png",
               },
               {
                 title:
-                  "India Women Crowned World Champions 2025: Reddy Anna Analysis",
+                  "India Women Crowned World Champions 2025: Winfast99 Analysis",
                 date: "November 8, 2025",
                 imgUrl: "/Pic8.png",
               },
               {
                 title:
-                  "India W vs South Africa W, Final – Match Prediction on Reddy Anna",
+                  "India W vs South Africa W, Final – Match Prediction on Winfast99",
                 date: "November 8, 2025",
                 imgUrl: "/Pic8.png",
               },
               {
-                title: "Reddy Anna Tennis Betting Guide: Master Tennis Bets",
+                title: "Winfast99 Tennis Betting Guide: Master Tennis Bets",
                 date: "November 8, 2025",
                 imgUrl: "/Pic8.png",
               },
