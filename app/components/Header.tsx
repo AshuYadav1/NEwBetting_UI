@@ -8,13 +8,13 @@ const Header = () => {
           <Image
             src={"/LOGO.png"}
             alt="banner"
-            width={160}
-            height={60}
-            className="size-14 md:size-16 lg:size-20"
+            width={100}
+            height={100}
+            className="size-20"
           />
         </div>
 
-        <div className="flex flex-row gap-2 md:gap-6">
+        <div className="flex flex-row gap-4 md:gap-6">
           <a
             href={`https://wa.me/447447800467`}
             className="px-4 py-2 rounded-lg bg-amber-300 font-semibold text-white hover:scale-95 hover:text-blue-800 transition-transform cursor-pointer"
