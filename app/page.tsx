@@ -410,43 +410,43 @@ export default function Home() {
         <section className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-5 gap-4">
           <a
             href={`https://wa.me/447447800467`}
-            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/betgamesb.webp')] bg-violet-200 rounded-xl mx-auto"
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/betgamesb.webp')] rounded-xl mx-auto"
           ></a>
           <a
             href={`https://wa.me/447447800467`}
-            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/bingob.webp')] bg-violet-200 rounded-xl mx-auto"
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/bingob.webp')] rounded-xl mx-auto"
           ></a>
           <a
             href={`https://wa.me/447447800467`}
-            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/casinob.webp')] bg-violet-200 rounded-xl mx-auto"
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/casinob.webp')] rounded-xl mx-auto"
           ></a>
           <a
             href={`https://wa.me/447447800467`}
-            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/ezugib.webp')] bg-violet-200 rounded-xl mx-auto"
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/ezugib.webp')] rounded-xl mx-auto"
           ></a>
           <a
             href={`https://wa.me/447447800467`}
-            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/fishingb.webp')] bg-violet-200 rounded-xl mx-auto"
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/fishingb.webp')] rounded-xl mx-auto"
           ></a>
           <a
             href={`https://wa.me/447447800467`}
-            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/jilib.webp')] bg-violet-200 rounded-xl mx-auto"
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/jilib.webp')] rounded-xl mx-auto"
           ></a>
           <a
             href={`https://wa.me/447447800467`}
-            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/liveb.webp')] bg-violet-200 rounded-xl mx-auto"
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/liveb.webp')] rounded-xl mx-auto"
           ></a>
           <a
             href={`https://wa.me/447447800467`}
-            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/superspadeb.webp')] bg-violet-200 rounded-xl mx-auto"
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/superspadeb.webp')] rounded-xl mx-auto"
           ></a>
           <a
             href={`https://wa.me/447447800467`}
-            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/tablegamesb.webp')] bg-violet-200 rounded-xl mx-auto"
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/tablegamesb.webp')] rounded-xl mx-auto"
           ></a>
           <a
             href={`https://wa.me/447447800467`}
-            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/virtualb.webp')] bg-violet-200 rounded-xl mx-auto"
+            className="h-28 w-full bg-no-repeat bg-cover bg-[url('/virtualb.webp')] rounded-xl mx-auto"
           ></a>
         </section>
       </div>
@@ -457,12 +457,12 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-extrabold">
               Join Winfast99
             </h2>
-            <p className="text-2xl md:text-3xl font-bold mt-4">
+            <p className="text-2xl md:text-3xl font-bold mt-4 mb-8">
               Best Online Betting Platform in India
             </p>
             <a
               href={`https://wa.me/447447800467`}
-              className="py-3 px-10 md:px-20 bg-yellow-500 text-black font-bold rounded-full mt-6"
+              className="py-3 px-10 md:px-20 bg-yellow-500 text-black font-bold rounded-full"
             >
               Sign Up
             </a>
@@ -505,23 +505,29 @@ export default function Home() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
             {[
-              "Trusted and reliable platform",
-              "Wide range of betting options",
-              "24-hour withdrawal service",
-              "User-friendly interface",
-              "Mobile-friendly design",
-              "24/7 customer support",
-            ].map((title, idx) => (
+              { title: "Trusted and reliable platform", img: "/trust.webp" },
+              { title: "Wide range of betting options", img: "/pantone.webp" },
+              { title: "24-hour withdrawal service", img: "/atm.webp" },
+              { title: "User-friendly interface", img: "/login.webp" },
+              { title: "Mobile-friendly design", img: "/mobile.webp" },
+              { title: "24/7 customer support", img: "/24-hour-service.webp" },
+            ].map((value, idx) => (
               <div
                 key={idx}
-                className="group h-72 w-full bg-white rounded-xl hover:bg-yellow-500 transition-all p-6 flex flex-col gap-2"
+                className="group h-72 w-full bg-white rounded-xl hover:bg-yellow-500 transition-all p-6 flex flex-col items-center gap-2"
               >
-                <div className="size-20"></div>
-                <h3 className="text-center font-bold text-white group-hover:block">
-                  {title}
+                <Image
+                  src={`${value.img}`}
+                  alt="icons"
+                  height={80}
+                  width={80}
+                  className="size-20"
+                />
+                <h3 className="text-center font-bold  text-black lg:text-white group-hover:block">
+                  {value.title}
                 </h3>
                 <p className="text-center text-black font-medium text-sm">
-                  {getBenefitDescription(title)}
+                  {getBenefitDescription(value.title)}
                 </p>
               </div>
             ))}
@@ -540,7 +546,7 @@ export default function Home() {
             create an account on Winfast99:
           </p>
 
-          <ul className="text-base md:text-lg font-bold list-disc pl-6 space-y-2 my-4">
+          <ul className="text-base md:text-lg font-bold list-disc pl-6 space-y-2 mt-4 mb-8">
             <li>Visit the Winfast99 website reddysports.com</li>
             <li>Click on the “Sign Up” button.</li>
             <li>
@@ -689,8 +695,8 @@ export default function Home() {
             and deposit. We use secure, authorized Indian gateways with no extra
             charges.
           </p>
-          <div className="text-3xl font-medium w-full mt-8 rounded-md">
-            UPI | Paytm | Gpay | Bank Deposit | PhonePe
+          <div className="text-3xl font-medium w-full mt-8 rounded-md text-center tracking-wide">
+            Bank Deposit | UPI | Paytm | Gpay | PhonePe
           </div>
           <div className="flex justify-center mt-10">
             <a
