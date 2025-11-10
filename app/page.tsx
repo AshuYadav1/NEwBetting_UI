@@ -689,7 +689,9 @@ export default function Home() {
             and deposit. We use secure, authorized Indian gateways with no extra
             charges.
           </p>
-          <div className="h-28 w-full bg-red-400 mt-8 rounded-md"></div>
+          <div className="text-3xl font-medium w-full mt-8 rounded-md">
+            UPI | Paytm | Gpay | Bank Deposit | PhonePe
+          </div>
           <div className="flex justify-center mt-10">
             <a
               href={`https://wa.me/447447800467`}
