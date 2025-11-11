@@ -452,7 +452,7 @@ export default function Home() {
       </div>
       {/* Hero Section */}
       <section className="min-h-96 w-full bg-linear-to-t from-red-900 to-black">
-        <div className="h-full max-w-6xl mx-auto px-4 text-white flex flex-col md:flex-row items-center justify-between gap-10 py-10">
+        <div className="h-full max-w-6xl mx-auto px-4 text-white flex flex-col md:flex-row items-center justify-evenly gap-10 py-10">
           <div className="text-center md:text-left">
             <h2 className="text-3xl md:text-4xl font-extrabold">
               Join Winfast99
@@ -467,12 +467,12 @@ export default function Home() {
               Sign Up
             </a>
           </div>
-          <div className="h-60 md:h-72 w-full md:w-[540px] bg-red-500 rounded-xl"></div>
+          <img src={"/img1.png"} alt="img" className="" />
         </div>
       </section>
       {/* About Section */}
       <section className="w-full bg-black py-10">
-        <div className="max-w-6xl mx-auto px-4 text-white grid grid-cols-1 md:grid-cols-2 gap-10">
+        <div className="max-w-6xl mx-auto px-4 text-white flex flex-col md:flex-row items-center justify-evenly gap-10">
           <div className="space-y-4">
             <h2 className="text-3xl md:text-4xl font-bold">About Winfast99</h2>
             <p className="text-base md:text-lg tracking-wide">
@@ -487,13 +487,16 @@ export default function Home() {
               than 10 Lakh happy customers and over 200 offline branches.
             </p>
           </div>
-          <div className="h-60 md:h-72 w-full md:w-96 bg-red-500 rounded-xl"></div>
+          <img
+            src={"/img2.png"}
+            className="h-60 md:h-72 w-full md:w-96 rounded-xl"
+          />
         </div>
       </section>
       {/* Promo Section */}
       <section className="min-h-80 w-full bg-black py-10">
         <div className="max-w-6xl mx-auto px-4 text-white">
-          <div className="h-60 md:h-80 w-full bg-red-500 rounded-xl"></div>
+          <img src={"/img 3.png"} className="h-60 md:h-80 w-full"></img>
         </div>
       </section>
       {/* Benefits Section */}
@@ -592,7 +595,7 @@ export default function Home() {
               </li>
             </ul>
           </div>
-          <div className="h-60 md:h-72 w-full md:w-[480px] bg-red-500 rounded-xl"></div>
+          <img src={"img1.png"} className="h-60 md:h-72 w-full md:w-[480px]" />
         </div>
       </section>
       {/* Games Section */}
