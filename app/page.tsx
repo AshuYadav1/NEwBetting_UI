@@ -451,7 +451,7 @@ export default function Home() {
         </section>
       </div>
       {/* Hero Section */}
-      <section className="min-h-96 w-full bg-linear-to-t from-red-900 to-black">
+      <section className="w-full bg-linear-to-t from-red-900 to-black">
         <div className="h-full max-w-6xl mx-auto px-4 text-white flex flex-col md:flex-row items-center justify-evenly gap-10 py-10">
           <div className="text-center md:text-left">
             <h2 className="text-3xl md:text-4xl font-extrabold">
@@ -494,9 +494,9 @@ export default function Home() {
         </div>
       </section>
       {/* Promo Section */}
-      <section className="min-h-80 w-full bg-black py-10">
+      <section className="w-full bg-black py-10">
         <div className="max-w-6xl mx-auto px-4 text-white">
-          <img src={"/img 3.png"} className="h-60 md:h-80 w-full"></img>
+          <img src={"/img 3.png"} className="md:h-80 w-full"></img>
         </div>
       </section>
       {/* Benefits Section */}
