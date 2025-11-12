@@ -2,12 +2,12 @@ import Image from "next/image";
 
 const Header = () => {
   return (
-    <header className="h-auto w-full bg-black text-white px-6 py-4 flex justify-center">
+    <header className="h-auto w-full bg-black text-white px-6 py-4 md:py-6 flex justify-center">
       <div className="h-auto w-full md:h-12 md:w-[70%] flex justify-between items-center">
         <div className="flex justify-between items-center w-full md:w-auto">
           <Image
-            src={"/LOGO.png"}
-            alt="banner"
+            src={"/logo1.png"}
+            alt="LOGO"
             width={100}
             height={100}
             className="size-20"
