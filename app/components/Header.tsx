@@ -5,14 +5,15 @@ const Header = () => {
     <header className="h-auto w-full bg-black text-white px-2 md:px-6 py-4 md:py-6 flex justify-center">
       <div className="h-auto w-full md:h-12 md:w-[70%] flex justify-between items-center">
         <div className="flex justify-between items-center w-full md:w-auto">
-          <Image
-            src={"/Logo.png"}
-            alt="LOGO"
-            width={240}
-            height={100}
-            className="w-32 md:w-40"
-          />
-        </div>
+  <img
+    src="/Logo.png"
+    alt="LOGO"
+    className="w-32 md:w-40"
+    width={240}
+    height={100}
+  />
+</div>
+
 
         <div className="flex flex-row gap-4 md:gap-6">
           <a
