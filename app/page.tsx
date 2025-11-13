@@ -1,4 +1,3 @@
-import Image from "next/image";
 import FaqAccordion from "./components/FaqAccordion";
 
 const faqData = [
@@ -142,7 +141,7 @@ export default function Home() {
         <section className="w-full">
           {/* Cricket Header */}
           <p className="w-full sm:w-60 h-12 px-4 text-xl md:text-2xl font-bold text-white bg-red-700 flex justify-center sm:justify-start items-center gap-3">
-            <Image
+            <img
               src="/cricketicon.webp"
               alt="ball img"
               height={32}
@@ -201,7 +200,7 @@ export default function Home() {
         <section className="w-full space-y-4 mt-8">
           {/* Football Header */}
           <p className="w-full sm:w-60 h-12 px-4 text-xl md:text-2xl font-bold text-white bg-red-700 flex justify-center sm:justify-start items-center gap-3">
-            <Image
+            <img
               src="/footballicon.webp"
               alt="ball img"
               height={32}
@@ -259,7 +258,7 @@ export default function Home() {
         <section className="w-full space-y-4 mt-8">
           {/* Football Header */}
           <p className="w-full sm:w-60 h-12 px-4 text-xl md:text-2xl font-bold text-white bg-red-700 flex justify-center sm:justify-start items-center gap-3">
-            <Image
+            <img
               src="/tenniscon.webp"
               alt="ball img"
               height={32}
@@ -519,8 +518,8 @@ export default function Home() {
                 key={idx}
                 className="group h-72 w-full bg-white rounded-xl hover:bg-yellow-500 transition-all p-6 flex flex-col items-center justify-center gap-2"
               >
-                <Image
-                  src={`${value.img}`}
+                <img
+                  src={value.img}
                   alt="icons"
                   height={80}
                   width={80}
@@ -595,7 +594,7 @@ export default function Home() {
               </li>
             </ul>
           </div>
-          <img src={"img1.png"} className="h-60 md:h-72 w-full md:w-[480px]" />
+          <img src={"/img1.png"} className="h-60 md:h-72 w-full md:w-[480px]" />
         </div>
       </section>
       {/* Games Section */}

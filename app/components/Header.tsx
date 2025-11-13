@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 const Header = () => {
   return (
     <header className="h-auto w-full bg-black text-white px-2 md:px-6 py-4 md:py-6 flex justify-center">
